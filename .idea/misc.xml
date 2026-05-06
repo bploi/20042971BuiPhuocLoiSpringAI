@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="KubernetesApiProvider"><![CDATA[{}]]></component>
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/WWW_21085461_VuMinhThuan_Spring_AI_MiniProject-main/pom.xml" />
+        <option value="$PROJECT_DIR$/WWW_20042971_Bùi Phước Lợi_SpringAI/pom.xml" />
+        <option value="$PROJECT_DIR$/20042971_Bui Phuoc Loi_SpringAI/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_21" default="true" project-jdk-name="ms-21" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>
